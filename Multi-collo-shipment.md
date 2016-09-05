@@ -52,3 +52,5 @@ $shipment2->setGroups(new ComplexTypes\ArrayOfGroup([$group2]));
 
 $result = $client->generateLabels(new ComplexTypes\ArrayOfShipment([$shipment1,$shipment2]));
 ```
+
+Note that you must `clone` the addresses in the second `$shipment->setAddressess()` call. If you don't, PHP will optimize them into a single object with two references pointing to it. The PostNL server doesn't understand this.
