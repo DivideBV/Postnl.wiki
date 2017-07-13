@@ -1,8 +1,6 @@
-The Location webservice allows you to obtain information about PostNL pickup-point locations.
+The Location webservice allows you to obtain information about PostNL pickup-point locations. See the [PostNL developer documentation](https://developer.postnl.nl/apis/location-webservice/documentation) for detailed information.
 
 ## Example
-
-See [README.md](../blob/master/README.md) for basic usage.
 
 First create a API client, as usual:
 ```php
@@ -27,7 +25,7 @@ foreach($locations as $location) {
 ```
 
 ### GetLocation
-Get information about a single pickup-point location,'
+Get information about a single pickup-point location,
 identified by its locationCode.
 
 ***NOTE***: This function returns a array of locations,
