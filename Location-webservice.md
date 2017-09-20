@@ -13,9 +13,8 @@ $client = new Postnl(...);
 ### GetNearestLocations
 Get a list of locations near/around a certain postcode.
 
-***NOTE***: The function is implemented under a different name (`GetNearestLocation` instead of (`GetNearestLocations`) in the library. See [#48](../issues/48).
 ```php
-$response = $client->GetNearestLocation('1234AB');
+$response = $client->GetNearestLocations('1234AB');
 $locations = $response->getGetLocationsResult();
 foreach($locations as $location) {
     // get the information you want from $location
