@@ -3,14 +3,16 @@ Each `Shipment` must have its own unique barcode. The MainBarcode of the group m
 
 ## Example
 
-See [README.md](../blob/master/README.md) for basic usage.
-
+First create a API client, as usual:
 ```php
 use DivideBV\Postnl\Postnl;
 use DivideBV\Postnl\ComplexTypes;
 
-// Create a client object, addresses etc...
 $client = new Postnl(...);
+```
+
+```php
+// Create addresses...
 $receiverAddress = ComplexTypes\Address::create()
 // fill in address
 $senderAddress = ComplexTypes\Address::create();
