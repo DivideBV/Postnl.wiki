@@ -50,5 +50,6 @@ foreach ($result->getLabels() as $label) {
 	$filename = "label_{$i}.pdf";
 	$file = new \SplFileObject($filename, 'w');
 	$file->fwrite($label->getContent());
+	$i++;
 }
 ```
