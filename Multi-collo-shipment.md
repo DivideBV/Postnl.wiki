@@ -52,7 +52,7 @@ $group2 = ComplexTypes\Group::create()
     ->setMainBarcode($barcode1);
 $shipment2->setGroups(new ComplexTypes\ArrayOfGroup([$group2]));
 
-$result = $client->generateLabels(new ComplexTypes\ArrayOfShipment([$shipment1,$shipment2]));
+$results = $client->generateLabels(new ComplexTypes\ArrayOfShipment([$shipment1,$shipment2]));
 
 $i=0;
 foreach($results->getResponseShipments() as $result) {
